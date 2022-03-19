@@ -11,3 +11,6 @@ heroku buildpacks:set heroku/python --app appname
 heroku buildpacks:add --index 1 heroku/nodejs --app appname
 ```
 In Heroku UI set config var `URI` to the app URL without trailing slash (example, `http://appname.herokuapp.com`) and set `MONGO_HOST` to a MongoDb connect URI that has credentials included. Other config vars that can be set are mentioned [here]().
+
+## Start server
+To start your heroku instance go to the `Resources` tab and enable the web dyno. Then click on `Open App` close to the top right corner.

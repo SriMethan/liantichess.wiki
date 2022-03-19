@@ -8,4 +8,4 @@ Liantichess = **Li**chess **antichess**
 - [Heroku](https://github.com/SriMethan/Liantichess/wiki/Setting-up-a-Liantichess-Development-environment-on-Heroku)
 - [gitpod.io](https://github.com/SriMethan/Liantichess/wiki/Setting-up-a-Liantichess-Development-environment-on-gitpod.io)
 
-And for setting various other dev options checkout [this page]().
+And for setting various other dev options checkout [this page](https://github.com/SriMethan/Liantichess/wiki/Dev-Settings).

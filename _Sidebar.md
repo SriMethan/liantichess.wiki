@@ -5,3 +5,5 @@
   - [Setting up a Liantichess Development environment on gitpod.io](https://github.com/SriMethan/Liantichess/wiki/Setting-up-a-Liantichess-Development-environment-on-gitpod.io)
   - [Dev Settings](https://github.com/SriMethan/Liantichess/wiki/Dev-Settings)
   - [Mongodb UI](https://github.com/SriMethan/Liantichess/wiki/Mongodb-UI)
+- Liantichess Content
+  - [Writing a Blog Post](https://github.com/SriMethan/Liantichess/wiki/Writing-a-Blog-Post)

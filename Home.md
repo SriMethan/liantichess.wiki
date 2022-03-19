@@ -4,7 +4,7 @@ Liantichess = **Li**chess **antichess**
 
 ## Setting up a Liantichess Development environment
 
-- [Locally]()
+- [Locally](https://github.com/SriMethan/Liantichess/wiki/Setting-up-a-Liantichess-Development-environment-locally)
 - [Heroku]()
 - [gitpod.io]()
 

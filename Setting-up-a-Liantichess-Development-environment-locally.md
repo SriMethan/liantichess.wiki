@@ -15,7 +15,7 @@ yarn dev                                // Compile typescript files to javascrip
 yarn md                                 // Compile md files to html
 ```
 
-### Start server
+## Start server
 ```
 python3 server/server.py
 ```

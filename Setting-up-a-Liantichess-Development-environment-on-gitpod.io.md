@@ -9,7 +9,7 @@ You can open the repository in gitpod by attaching the repository url to `https:
 
 gitpod lets you configure one off initializing tasks and tasks that should be run on each startup.
 
-The project comes with the necessary gitpod config files that instruct gitpod to install dependencies, but this config file isn't enough to start Mongodb and the server. Hence to allow that add the following files to your repository to support gitpod.
+The project comes with the necessary gitpod config files that instruct gitpod to install dependencies, but this config file isn't enough to start MongoDb and the server. Hence to allow that add the following files to your repository to support gitpod.
 
 1. `.gitpod.yml`
 ```yml
@@ -27,7 +27,7 @@ tasks:
 ```dockerfile
 FROM gitpod/workspace-full
 
-# Install MongoDB
+# Install MongoDb
 # Source: https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu-tarball/#install-mongodb-community-edition
 RUN mkdir -p /tmp/mongodb && \
     cd /tmp/mongodb && \
@@ -58,7 +58,7 @@ python3 server/server.py
 !startserver.sh
 ```
 
-One these changes are made open gitpod as mentioned earlier and gitpod will build the dependencies and start Mongodb.
+One these changes are made open gitpod as mentioned earlier and gitpod will build the dependencies and start MongoDb.
 
 For the first time the server won't start as the installation will be still ongoing. So wait for the installation to finish and in the `Run Server` terminal tab type `./startserver.sh` and now the server will start ok.
 

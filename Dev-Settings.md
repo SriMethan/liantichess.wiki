@@ -11,7 +11,7 @@ To add titles Liantichess uses a private fork of [Liatomictitles](https://github
     console.log(`Liantichess titles listening at http://localhost:${PORT}`);
 ```
 
-If you don't want to use this method to change titles, you could simply make the title changes in your db. To do it using Mongodb UI, go to your mongodb database page and click on `Browse Collections`.
+If you don't want to use this method to change titles, you could simply make the title changes in your db. To do it using MongoDb UI, go to your MongoDb database page and click on `Browse Collections`.
 ![Browse Collections](https://user-images.githubusercontent.com/73843275/159110612-9d681512-bbc9-40ad-9cd7-dead63b069f1.png)
 - Now click on `user`.
 - Then click on the edit icon on the players name that you want to add title.
@@ -34,7 +34,7 @@ For [General Analysis](https://liantichess.herokuapp.com/analysis/antichess) Lia
 
 ## Heroku config vars
 - `URI` : Set it to your app URL. Example: `http://appname.herokuapp.com`.
-- `MONGO_HOST` : Set it to your mongo database URL. You will get this once Mongodb is up and running or if you are using Mongodb UI you will get this by following the instructions [here](https://github.com/SriMethan/Liantichess/wiki/Mongodb-UI).
+- `MONGO_HOST` : Set it to your mongo database URL. You will get this once MongoDb is up and running or if you are using MongoDb UI you will get this by following the instructions [here](https://github.com/SriMethan/Liantichess/wiki/MongoDb-UI).
 - `DEV` : Set it false to remove `DEV` when running a Liantichess dev instance (on Liantichess this is anyways not seen).
 - `FERNET_KEY` : Setup this if you want fairyfishnet. See [How to setup fairyfishnet](https://github.com/SriMethan/Liantichess/wiki/Dev-Settings/_edit#running-fairyfishnet) (Set `FISHNET_KEY` too).
 - `ADMINS` : Set it to names of the players (seperated by a space) that you want to allow to make tournaments and to allow to mute chat. Example: `cFlour SriMethan`.

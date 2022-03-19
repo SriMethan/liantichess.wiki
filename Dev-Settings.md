@@ -23,7 +23,7 @@ If you don't want to use this method to change titles, you could simply make the
 ## Running fairyfishnet
 Running fairyfishnet includes games with AI (or game with Fairy-Stockfish) and Analysis of games on Liantichess
 
-To run fairyfishnet, Liantichess uses a fork of [Pychess' fairyfishnet](https://github.com/gbtami/fairyfishnet) which you can find [here](https://github.com/TheYoBots/fairyfishnet). To set this up locally you need to locally set your `FERNET_KEY` and set `FISHNET_KEYS` to `"key": "username"` (example, `"mykeyname": "srimethan"`). Then type the following commands to start fishnet locally:
+To run fairyfishnet, Liantichess uses a fork of [Pychess' fairyfishnet](https://github.com/gbtami/fairyfishnet) which you can find [here](https://github.com/TheYoBots/fairyfishnet). To set this up locally you need to locally set your `FERNET_KEY` and set `FISHNET_KEYS` to `"key": "username"` (example, `"mykeyname": "srimethan"` so when running fairyfishnet change fishnetkey to mykeyname). Then type the following commands to start fishnet locally:
 ```
 git clone --recursive https://github.com/TheYoBots/fairyfishnet.git
 cd fairyfishnet
@@ -32,3 +32,11 @@ python fairyfishnet.py -k fishentkey --endpoint http://localhost:8080/fishnet/ #
 ```
 
 For [General Analysis](https://liantichess.herokuapp.com/analysis/antichess) Liantichess uses a fork of [fairy-stockfish.wasm](https://github.com/ianfab/stockfish.wasm) which you can find [here](https://github.com/ianfab/stockfish.wasm). This is directly added to the Liantichess repository so you well not need to seperately set this up.
+
+## Heroku config vars
+- `URI` : Set it to your app URL. Example: `http://appname.herokuapp.com`.
+- `MONGO_HOST` : Set it to your mongo database URL. You will get this once Mongodb is up and running or if you are using Mongodb UI you will get this by following the instructions [here](https://github.com/SriMethan/Liantichess/wiki/Mongodb-UI).
+- `DEV` : Set it false to remove `DEV` when running a Liantichess dev instance (on Liantichess this is anyways not seen).
+- `FERNET_KEY` : Setup this if you want fairyfishnet. See [How to setup fairyfishnet](https://github.com/SriMethan/Liantichess/wiki/Dev-Settings/_edit#running-fairyfishnet) (Set `FISHNET_KEY` too).
+- `ADMINS` : Set it to names of the players (seperated by a space) that you want to allow to make tournaments and to allow to mute chat. Example: `cFlour SriMethan`.
+- `TOURNAMENT_DIRECTORS` : Set it to the names of players (seperated by a space) that that can make special games like host a game for others.

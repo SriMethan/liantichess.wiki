@@ -7,3 +7,4 @@
   - [MongoDb UI](https://github.com/SriMethan/Liantichess/wiki/MongoDb-UI)
 - Liantichess Content
   - [Writing a Blog Post](https://github.com/SriMethan/Liantichess/wiki/Writing-a-Blog-Post)
+- [Related repositories](https://github.com/SriMethan/Liantichess/wiki/Related-repositories)

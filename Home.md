@@ -11,3 +11,6 @@ Liantichess = **Li**chess **antichess**
 
 ## Liantichess Content (Blogs/Documentation)
 - [Writing a Blog Post](https://github.com/SriMethan/Liantichess/wiki/Writing-a-Blog-Post) (Usually only for Admins)
+
+## Related repositories
+List of repositories related to Liantichess are [here](https://github.com/SriMethan/Liantichess/wiki/Related-repositories).

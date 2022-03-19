@@ -55,6 +55,6 @@ h('posts', [
                 h('time', '2022.11.03'),
             ]),
 ```
-Here to similar changes are made such as changing date (line 8 above), blog heading (line 5 above) and blog intro (line 6 above) (**Make sure this is the same as what you have added earlier.
+Here to similar changes are made such as changing date (line 8 above), blog heading (line 5 above) and blog intro (line 6 above) (**Make sure this is the same as what you have added earlier**).
 
 Your blog is ready to be published!

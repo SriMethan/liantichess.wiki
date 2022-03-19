@@ -1,7 +1,7 @@
 Given below are various settings that can be changed on your Dev instance and on Liantichess
 
 ## Adding/Removing Titles
-To add titles Liantichess uses a private fork of [Liatomictitles](https://github.com/easychessanimations/liatomictitles). Instructions on how to use it is pretty simple and is given in the [repository's README](https://github.com/easychessanimations/liatomictitles/README.md). The repository will support Liantichess without any edits, but the documents title is `Liantichess Titles Manager`. So if you would like to change that (optional, not required) you could just make the following few changes to that repository:
+To add titles Liantichess uses a private fork of [Liatomictitles](https://github.com/easychessanimations/liatomictitles). Instructions on how to use it is pretty simple and is given in the [repository's README](https://github.com/easychessanimations/liatomictitles/README.md). The repository will support Liantichess without any edits, but the documents title is `Liatomic Titles Manager`. So if you would like to change that (optional, not required) you could just make the following few changes to that repository:
 1. Edit [Line 119 of the `index.html` file](https://github.com/easychessanimations/liatomictitles/blob/main/index.html#L119) to:
 ```html
     document.title = `Liantichess Titles Manager`
@@ -13,12 +13,11 @@ To add titles Liantichess uses a private fork of [Liatomictitles](https://github
 
 If you don't want to use this method to change titles, you could simply make the title changes in your db. To do it using Mongodb UI, go to your mongodb database page and click on `Browse Collections`.
 ![Browse Collections](https://user-images.githubusercontent.com/73843275/159110612-9d681512-bbc9-40ad-9cd7-dead63b069f1.png)
-- now click on user
-- now click edit icon on the players name that you want to add title 
-- now add title: `"the title you want to give"` example, `title:"AGM"`
-- now click on update document
-- now go to your heroku page and restart all dynos 
- **done!**
+- Now click on `user`.
+- Then click on the edit icon on the players name that you want to add title.
+- Now add title: `"the title you want to give"` example, `title:"AGM"`
+- Next click on `update document`.
+- Now go to your heroku app dashboard (Heroku UI) and restart all dynos and the added titles will be updated.
 
 ## Running fairyfishnet
 Running fairyfishnet includes games with AI (or game with Fairy-Stockfish) and Analysis of games on Liantichess

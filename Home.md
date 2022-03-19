@@ -2,10 +2,9 @@
 
 Liantichess = **Li**chess **antichess**
 
-## Setting up a Liantichess Development environment
-
-- [Locally](https://github.com/SriMethan/Liantichess/wiki/Setting-up-a-Liantichess-Development-environment-locally)
-- [Heroku](https://github.com/SriMethan/Liantichess/wiki/Setting-up-a-Liantichess-Development-environment-on-Heroku)
-- [gitpod.io](https://github.com/SriMethan/Liantichess/wiki/Setting-up-a-Liantichess-Development-environment-on-gitpod.io)
-
-And for setting various other dev options checkout [this page](https://github.com/SriMethan/Liantichess/wiki/Dev-Settings).
+## Liantichess Development
+- [Setting up a Liantichess Development environment Locally](https://github.com/SriMethan/Liantichess/wiki/Setting-up-a-Liantichess-Development-environment-locally)
+- [Setting up a Liantichess Development environment on Heroku](https://github.com/SriMethan/Liantichess/wiki/Setting-up-a-Liantichess-Development-environment-on-Heroku)
+- [Setting up a Liantichess Development environment on gitpod.io](https://github.com/SriMethan/Liantichess/wiki/Setting-up-a-Liantichess-Development-environment-on-gitpod.io)
+- [Dev Settings](https://github.com/SriMethan/Liantichess/wiki/Dev-Settings)
+- [Mongodb UI](https://github.com/SriMethan/Liantichess/wiki/Mongodb-UI)

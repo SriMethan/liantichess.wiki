@@ -7,7 +7,7 @@ Liantichess = **Li**chess **antichess**
 - [Setting up a Liantichess Development environment on Heroku](https://github.com/SriMethan/Liantichess/wiki/Setting-up-a-Liantichess-Development-environment-on-Heroku)
 - [Setting up a Liantichess Development environment on gitpod.io](https://github.com/SriMethan/Liantichess/wiki/Setting-up-a-Liantichess-Development-environment-on-gitpod.io)
 - [Dev Settings](https://github.com/SriMethan/Liantichess/wiki/Dev-Settings)
-- [Mongodb UI](https://github.com/SriMethan/Liantichess/wiki/Mongodb-UI)
+- [MongoDb UI](https://github.com/SriMethan/Liantichess/wiki/MongoDb-UI)
 
 ## Liantichess Content (Blogs/Documentation)
 - [Writing a Blog Post](https://github.com/SriMethan/Liantichess/wiki/Writing-a-Blog-Post) (Usually only for Admins)

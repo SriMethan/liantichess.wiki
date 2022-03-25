@@ -8,3 +8,4 @@
 - Liantichess Content
   - [Writing a Blog Post](https://github.com/SriMethan/Liantichess/wiki/Writing-a-Blog-Post)
 - [Related repositories](https://github.com/SriMethan/Liantichess/wiki/Related-repositories)
+- [Variant adding Etiquette](https://github.com/SriMethan/liantichess/issues/72)

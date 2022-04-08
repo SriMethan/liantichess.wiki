@@ -6,8 +6,8 @@ A free/libre open source chess/chess variant UI developed for [pychess.org](http
 2. [**ianfab/Fairy-Stockfish**](https://github.com/ianfab/Fairy-Stockfish) <br/> <br/>
 An engine that supports various Chess, Regional, Fairy, etc Variants. Used in move generation and validation (particularly [pyffish](https://pypi.org/project/pyffish/)).
 
-3. [**TheYoBots/stockfish.wasm**](https://github.com/TheYoBots/stockfish.wasm) <br/> <br/>
-A fork of [fairy-stockfish.wasm](https://github.com/ianfab/stockfish.wasm) modified to support [Analysis](https://liantichess.herokuapp.com/analysis/antichess) for most Liantichess Variants.
+3. [**ianfab/fairy-stockfish.wasm**](https://github.com/ianfab/fairy-stockfish.wasm) <br/> <br/>
+To support [Analysis](https://liantichess.herokuapp.com/analysis/antichess) with [Fairy-Stockfish](https://github.com/ianfab/Fairy-Stockfish) for all [Liantichess Variants](https://liantichess.herokuapp.com/variants).
 
 4. [**TheYoBots/fairyfishnet**](https://github.com/TheYoBots/fairyfishnet) <br/> <br/>
 A fork of [fairyfishnet](https://github.com/gbtami/fairyfishnet) modified to support game analysis (`Request Computer Analysis`) for all Liantichess variants using [Fairy-Stockfish](https://github.com/ianfab/Fairy-Stockfish).

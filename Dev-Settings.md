@@ -35,7 +35,6 @@ For [General Analysis](https://liantichess.herokuapp.com/analysis/antichess) Lia
 ## Heroku config vars
 - `URI` : Set it to your app URL. Example: `http://appname.herokuapp.com`.
 - `MONGO_HOST` : Set it to your mongo database URL. You will get this once MongoDb is up and running or if you are using MongoDb UI you will get this by following the instructions [here](https://github.com/SriMethan/Liantichess/wiki/MongoDb-UI).
-- `DEV` : Set it false to remove `DEV` when running a Liantichess dev instance (on Liantichess this is anyways not seen).
 - `FERNET_KEY` : Setup this if you want fairyfishnet. See [How to setup fairyfishnet](https://github.com/SriMethan/Liantichess/wiki/Dev-Settings/_edit#running-fairyfishnet) (Set `FISHNET_KEY` too).
 - `ADMINS` : Set it to names of the players (seperated by a space) that you want to allow to make tournaments and to allow to mute chat. Example: `cFlour SriMethan`.
 - `TOURNAMENT_DIRECTORS` : Set it to the names of players (seperated by a space) that that can make special games like host a game for others.

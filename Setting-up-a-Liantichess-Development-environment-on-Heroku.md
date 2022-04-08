@@ -5,7 +5,7 @@ Setting up Liantichess on Heroku's UI is one of the simplest ways to setup a Lia
 - [Mongo daemon](https://docs.mongodb.com/manual/installation/)
 
 ## Project setup
-Create a Heroku app (both app name and region do not really matter). Then go to the `Deploys` tab in Heroku UI and select `Connect to GitHub` and click to search and select your fork of Liantichess. Once that is done click on `deploy` (you could also select automatic deploy if you want heroku to automatically publish changes to your Dev instance. Then issue the following commands in Heroku CLI to set the necessary buildpacks.
+Create a Heroku app (both app name and region do not really matter). Then go to the `Deploys` tab in Heroku UI and select `Connect to GitHub` and click to search and select your fork of Liantichess. Once that is done click on `deploy` (you could also select automatic deploy if you want heroku to automatically publish changes to your Dev instance). Then issue the following commands in Heroku CLI to set the necessary buildpacks.
 ```
 heroku buildpacks:set heroku/python --app appname
 heroku buildpacks:add --index 1 heroku/nodejs --app appname

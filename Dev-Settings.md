@@ -1,15 +1,7 @@
 Given below are various settings that can be changed on your Dev instance and on Liantichess
 
 ## Adding/Removing Titles
-To add titles Liantichess uses a private fork of [Liatomictitles](https://github.com/easychessanimations/liatomictitles). Instructions on how to use it is pretty simple and is given in the [repository's README](https://github.com/easychessanimations/liatomictitles/README.md). The repository will support Liantichess without any edits, but the documents title is `Liatomic Titles Manager`. So if you would like to change that (optional, not required) you could just make the following few changes to that repository:
-1. Edit [Line 119 of the `index.html` file](https://github.com/easychessanimations/liatomictitles/blob/main/index.html#L119) to:
-```html
-    document.title = `Liantichess Titles Manager`
-```
-2. Edit [Line 91 of the `server.js` file](https://github.com/easychessanimations/liatomictitles/blob/ea22c1c2a4a0ee984f1ceab5aed2178f129530a6/server.js#L91) to:
-```js
-    console.log(`Liantichess titles listening at http://localhost:${PORT}`);
-```
+To add titles Liantichess uses a fork of [Liatomictitles](https://github.com/easychessanimations/liatomictitles) which is [Liantichesstitles](https://github.com/SriMethan/liantichesstitles). Instructions on how to use it is pretty simple and is given in the [repository's README](https://github.com/SriMethan/liantichesstitles/README.md)
 
 If you don't want to use this method to change titles, you could simply make the title changes in your db. To do it using MongoDb UI, go to your MongoDb database page and click on `Browse Collections`.
 ![Browse Collections](https://user-images.githubusercontent.com/73843275/159110612-9d681512-bbc9-40ad-9cd7-dead63b069f1.png)
